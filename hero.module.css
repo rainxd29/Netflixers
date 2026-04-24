@@ -1,0 +1,116 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: white;
+  text-align: center;
+}
+
+/* BACKGROUND */
+.backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+/* GRID */
+.posterGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+  transform: scale(1.2);
+  filter: blur(8px) brightness(0.5);
+}
+
+/* POSTERS */
+.poster {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+/* OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.85)
+  );
+  box-shadow: inset 120px 0 150px rgba(0,0,0,0.9),
+              inset -120px 0 150px rgba(0,0,0,0.9);
+}
+
+/* CONTENT */
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.heading {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 900;
+  margin-bottom: 16px;
+}
+
+.subheading {
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+  margin-bottom: 20px;
+}
+
+.cta {
+  margin-bottom: 20px;
+  color: rgba(255,255,255,0.9);
+}
+
+/* FORM */
+.emailForm {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.input {
+  height: 58px;
+  padding: 0 16px;
+  min-width: 250px;
+  background: rgba(22,22,22,0.85);
+  border: 1px solid rgba(128,128,128,0.7);
+  border-radius: 4px;
+  color: white;
+}
+
+.button {
+  height: 58px;
+  padding: 0 24px;
+  background: #e50914;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background: #f40612;
+  transform: scale(1.05);
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .emailForm {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .button {
+    width: 100%;
+  }
+}

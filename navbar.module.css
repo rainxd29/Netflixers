@@ -1,0 +1,73 @@
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 3.5%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logoSvg {
+  width: 167px;
+  height: 45px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.languageSelect {
+  background-color: transparent;
+  color: var(--netflix-white);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 4px;
+  padding: 6px 28px 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='white' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 10px;
+}
+
+.languageSelect:focus {
+  outline: none;
+  border-color: var(--netflix-white);
+}
+
+.signInBtn {
+  background-color: var(--netflix-red);
+  color: var(--netflix-white);
+  padding: 8px 18px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background-color 0.2s ease;
+}
+
+.signInBtn:hover {
+  background-color: var(--netflix-red-hover);
+}
+
+@media (max-width: 768px) {
+  .logoSvg {
+    width: 120px;
+    height: 32px;
+  }
+
+  .navbar {
+    padding: 16px 4%;
+  }
+}
